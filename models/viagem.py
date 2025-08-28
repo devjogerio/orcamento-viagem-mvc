@@ -52,7 +52,7 @@ class Viagem:
                 )
                 self.id = cursor.lastrowid
             else:
-                # Atualizar viagem existente
+            # Atualizar viagem existente
                 cursor.execute(
                     'UPDATE viagens SET nome=?, destino=?, data=?, orcamento=? '
                     'WHERE id=?',

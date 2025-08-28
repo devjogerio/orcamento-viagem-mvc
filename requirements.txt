@@ -1,0 +1,13 @@
+# Dependências do projeto Orçamento de Viagem
+# Interface gráfica (já incluída no Python padrão)
+# tkinter - Interface gráfica (built-in no Python)
+
+# Banco de dados (já incluído no Python padrão)
+# sqlite3 - Banco de dados (built-in no Python)
+
+# Ferramentas de desenvolvimento
+flake8>=6.0.0  # Verificação de código PEP-8
+
+# Nota: Este projeto utiliza apenas bibliotecas padrão do Python
+# tkinter e sqlite3 já vêm incluídos na instalação padrão do Python
+# Para desenvolvimento, recomenda-se instalar o flake8 para verificação de código
